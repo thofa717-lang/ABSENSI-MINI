@@ -1,0 +1,72 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ABSEN MI NURUL ISLAM KUMPULREJO</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial;margin:0;background:#e8f5e9;padding:10px}
+.box{background:#fff;max-width:900px;margin:auto;border-radius:12px;overflow:hidden;padding-bottom:15px}
+.sampul{background:#0b6e4f;color:#fff;text-align:center;padding:20px 15px}
+.sampul h1{font-size:22px;margin:5px 0}.sampul h2{font-size:17px;margin:0;color:#FFD700}.sampul p{font-size:13px}
+.badge{display:inline-block;background:#FFD700;color:#000;padding:5px 12px;border-radius:20px;font-weight:bold;font-size:13px;margin:3px}
+.isi{padding:0 15px}
+.tab{display:flex;gap:8px;margin:12px 0}.tab button{flex:1;padding:13px;font-size:15px}.tab button.aktif{background:#FFD700;color:#000;border:2px solid #0b6e4f}
+select,input,button{width:100%;padding:12px;font-size:16px;margin:6px 0;border-radius:8px;border:1px solid #ccc}
+button{background:#0b6e4f;color:#fff;border:none;font-weight:bold}
+button.hijau{background:#2e7d32}button.orange{background:#ef6c00}button.biru{background:#1565c0}
+table{width:100%;border-collapse:collapse;margin-top:10px}th,td{border:1px solid #ddd;padding:8px;font-size:14px}th{background:#0b6e4f;color:#fff}td select{padding:6px;margin:0}
+.kotak{background:#f1f8e9;padding:10px;border-radius:8px;margin-top:10px;white-space:pre-wrap}
+</style></head><body><div class="box">
+<div class="sampul"><div style="font-size:28px;font-weight:bold">MI NURUL ISLAM</div><h1>APLIKASI ABSENSI</h1><h2>MI NURUL ISLAM KUMPULREJO</h2><p>Kumpulrejo - Parengan - Tuban | WA: 082234665717<br>Kepala Sekolah: MUSTOFA, S.Pd.I - Ikhlas Beramal</p><div><span class="badge">114 Murid</span><span class="badge">9 Guru</span><span class="badge">6 Kelas</span></div></div>
+<div class="isi">
+<div class="tab"><button id="btnGuru" class="aktif" onclick="ganti('guru')">ABSEN GURU</button><button id="btnMurid" onclick="ganti('murid')">ABSEN MURID</button></div>
+<label><b>Tanggal:</b></label><input type="date" id="tgl">
+<div id="boxGuru">
+<label><b>Pilih Nama Guru:</b></label><select id="namaGuru">
+<option>MUSTOFA, S.Pd.I - Kepala Sekolah / PAI</option><option>KASWITI, S.Pd - Guru Kelas / Humas</option><option>KUSTIMAH, S.Pd - Guru Kelas / Pustaka</option><option>SITI MUNAWAROH, S.Pd - Guru Kelas / Kamtib</option><option>SITI NURHIDAYAH, S.Pd - Guru Kelas / Kurikulum</option><option>ANANG SASMIKO, S.Pd - B. Inggris / Operator</option><option>MOH. MUTTAQIN, S.Pd.I - Guru Kelas / Pramuka</option><option>SITI MAHMUDAH, M.Pd - Guru Kelas / Sarpras</option><option>KARIMATUM MAS'ULA, M.Pd - PAI / Pustaka</option></select>
+<label><b>Status Kehadiran Guru:</b></label><select id="statusGuru"><option>Hadir</option><option>Izin</option><option>Sakit</option><option>Dinas Luar</option><option>Alpa</option></select>
+<label><b>Keterangan / Jam Datang:</b></label><input type="text" id="ketGuru" placeholder="Contoh: Datang 06.45, Izin ada acara keluarga">
+<button class="hijau" onclick="absenGuru()">ABSEN GURU SEKARANG</button>
+<div class="kotak" id="hasilGuru">Pilih nama guru, status, terus pencet ABSEN GURU.</div>
+<button class="orange" onclick="kirimGuruWA()">KIRIM ABSEN GURU KE WA</button>
+</div>
+<div id="boxMurid" style="display:none">
+<label><b>Sing Absen Sopo?</b></label><select id="siapa"><option>Guru sing absenke murid</option><option>Murid / Wali absen dewe</option></select>
+<label><b>Pilih Kelas:</b></label><select id="kelas" onchange="tampil()">
+<option value="1">Kelas 1 - 25 Murid</option><option value="2">Kelas 2 - 22 Murid</option>
+<option value="3">Kelas 3 - 19 Murid</option><option value="4">Kelas 4 - 20 Murid</option>
+<option value="5">Kelas 5 - 9 Murid</option><option value="6">Kelas 6 - 19 Murid</option></select>
+<label><b>Guru Pengajar:</b></label><select id="guru">
+<option>MUSTOFA, S.Pd.I - Kepala Sekolah / PAI</option><option>KASWITI, S.Pd - Guru Kelas / Humas</option><option>KUSTIMAH, S.Pd - Guru Kelas / Pustaka</option><option>SITI MUNAWAROH, S.Pd - Guru Kelas / Kamtib</option><option>SITI NURHIDAYAH, S.Pd - Guru Kelas / Kurikulum</option><option>ANANG SASMIKO, S.Pd - B. Inggris / Operator</option><option>MOH. MUTTAQIN, S.Pd.I - Guru Kelas / Pramuka</option><option>SITI MAHMUDAH, M.Pd - Guru Kelas / Sarpras</option><option>KARIMATUM MAS'ULA, M.Pd - PAI / Pustaka</option></select>
+<table><tr><th>No</th><th>Nama Murid</th><th>Status</th></tr><tbody id="daftar"></tbody></table>
+<button class="hijau" onclick="hadirSemua()">HADIR SEMUA</button>
+<button onclick="simpan()">SIMPAN ABSEN MURID</button>
+<button class="orange" onclick="kirimWA()">KIRIM ABSEN MURID KE WA</button>
+<div class="kotak" id="hasil">Pilih kelas, absen, terus Simpan.</div>
+</div>
+<button class="biru" onclick="window.print()">PRINT</button>
+<p style="text-align:center;font-size:12px;color:#888">MI Nurul Islam Kumpulrejo - Parengan - Tuban<br>WA: 082234665717</p>
+</div></div>
+<script>
+var murid={
+1:["Abyasa Mangala Nareswara Carimma Putra","Abdul Hafidz Hidayaturrobi'","Ahmad Aryan Kurniawan","Ahmad Bilal Hafiz Athoilah","Ahmad Habibi Syakil","Ahmad Nur Fais","Ahmad Rayyan Kurniawan","Aiza Kirania Leia","Akram Zaydan Hidayatullah","Asyifa Putri","Azzuhra Faizul Muna","Bahrul Latif Ridwan","Genduk Anisa Putri","Humaira Zada Mufidah","Imam Kurnia","Jamaluddin Habiby","Layla Najma Hakhiza","Muhammad Alif Dwi Avif Fadli","Muhamad Irfan Mahmudi","Nuril Maulana Al Mubarok","Nurul Huda Zazuli","Ricko Muhammad Seftian","Syarif Aqmar Alvaro","Zalfa Nur Adinda","Husna Syafa'atul Mubarak"],
+2:["Abila Median Putri","Ahmad Dewa Dinata","Abid Nur Zaky","Ahmad Puji Santoso","Alfina Rose Malika","Andika Ar Rahman","Andin Sri Lestari","Angga Aditiya Wijaya","Aqila Khoirunnisa","Ariel Faiza Ardhani","Athabikal Husna","Azahra Khoirunnisa","Azam Ma'ruf Ihsan","Azka Adli Saputra","Dhio Gevano Al Ghifari","Hanin Rayhana Syahira","Kamila Az Zahra Nur Rizqiya","Maulana Azril Alfariq","Muhammad Akmal Saiful Qohar","Muhammad Hifdil Islam","Septian Abdul Muiz","Siti Sabrina Aisyah"],
+3:["Adz Akilah Banafsha Carimma Ameera Kekona","Ahmad Robith Ikmalal Fikri","Arshaka Virendra Shafwan","Arsyila Ardiningrum","Aulya Izzatunnisa","Candra Githa","Candra Ningtyas","Dhafin Dwi Andika","Dhefita Nissa Nur Azizah","Early Najiha Septiana","Fatimah Hidayatunnisa","Jihan Sasa Talita Ulfa","Lathifa Naufalin Ni'amah","Muhammad Faza Kemalul Maziy","Mushlihatul Ummah","Nadira Auliya Novita","Naraya Alysha Almagfira","Rizky Adam Al Fahri","Safia Tania Mecha"],
+4:["Qubaila Fajriya Khairani","Ahmad Faris Maulana","Ahmat Ridwan Wilyansah","Alisya Anindita Salsabila","Aurel Alivia Zulmayana","Muhammad Arifin Ilham","Muhammad Faishal Hanif","Muhammad Irsyadul Ibad","Nur Hana Auliya Azzahra","Risdianto","Mohammad Fatkhul Rozik","Hidayatul Wahidiyah","Khalwa Alisa Reyfa Sugiono","M. Na'imul Wildan Labib","Tania Callista Putri","Varel Bram Wijaya","Novaina Thalita Zahrani Ismi","Kafa Zainun Ni'am","Felicia Naufalyn Ramadhani","Alayyahanum Adawiyah"],
+5:["Asifha Cinta Adelia","Agus Susilo Priyo Utomo","Alvian Nicho Pratama","Ahmad Husain Asyifa","Asyraf Askari Al Hakim","Bilqis Keysa Rifda","Daffa Ibnu Havidz","Faiha Akma Janitra","Ahmad Maulana Yusuf Efendi"],
+6:["NUR KHORIB","MUHAMMAD SYAMSUL ARIFIN","SITI SYAFIA INDRIANI","THOMY WIJAYA","EMHA SYAIQ EL BARQIE","ERLITA ARSIFA SALSABILA","ARGA SAPUTRA","AHMAD FIDAUL HAQ","DEVIANA NUR RAMADHANI","MUHAMMAD ALI ZAINAL ABIDIN","SAIFUL RIZAL","MUHAMMAD NUR KHOLIS","LAILA EKA RAHMAWATI","JUANITA VALENSYA AYUNI","AHMADA NURIL HUDA","MUHAMMAD NAUFAL JALALLUDIN","MEIS'YA VENTYA NUR","SATRIO WAHYU UTOMO","SYARIF IQBAL MAULANA"]
+};
+document.getElementById("tgl").valueAsDate=new Date();
+function ganti(mode){if(mode=='guru'){document.getElementById("boxGuru").style.display="block";document.getElementById("boxMurid").style.display="none";document.getElementById("btnGuru").classList.add("aktif");document.getElementById("btnMurid").classList.remove("aktif")}else{document.getElementById("boxGuru").style.display="none";document.getElementById("boxMurid").style.display="block";document.getElementById("btnMurid").classList.add("aktif");document.getElementById("btnGuru").classList.remove("aktif")}}
+function tampil(){var k=document.getElementById("kelas").value;var h="";murid[k].forEach(function(n,i){h+="<tr><td>"+(i+1)+"</td><td>"+n+"</td><td><select><option>Hadir</option><option>Izin</option><option>Sakit</option><option>Alpa</option></select></td></tr>"});document.getElementById("daftar").innerHTML=h;document.getElementById("hasil").innerHTML="Kelas "+k+" - "+murid[k].length+" murid. Silahkan absen."}
+function hadirSemua(){document.querySelectorAll("#daftar select").forEach(function(x){x.value="Hadir"});alert("Kabeh wes Hadir!")}
+function absenGuru(){var t=document.getElementById("tgl").value;var g=document.getElementById("namaGuru").value;var s=document.getElementById("statusGuru").value;var k=document.getElementById("ketGuru").value;var txt="ABSEN GURU MI NURUL ISLAM KUMPULREJO\nTanggal: "+t+"\nGuru: "+g+"\nStatus: "+s+"\nKet: "+k+"\nKumpulrejo Parengan Tuban";document.getElementById("hasilGuru").innerText=txt;alert("Absen Guru wes kesimpen!")}
+function kirimGuruWA(){var txt=document.getElementById("hasilGuru").innerText;window.open("https://wa.me/6282234665717?text="+encodeURIComponent(txt),"_blank")}
+function rekap(){var k=document.getElementById("kelas").value;var g=document.getElementById("guru").value;var t=document.getElementById("tgl").value;var siapa=document.getElementById("siapa").value;var s=document.querySelectorAll("#daftar select");var H=0,I=0,S=0,A=0;s.forEach(function(x){if(x.value=="Hadir")H++;if(x.value=="Izin")I++;if(x.value=="Sakit")S++;if(x.value=="Alpa")A++});return"ABSEN MURID MI NURUL ISLAM KUMPULREJO\nTanggal: "+t+"\nKelas: "+k+"\nDiabsen oleh: "+siapa+"\nGuru: "+g+"\nHadir: "+H+" | Izin: "+I+" | Sakit: "+S+" | Alpa: "+A+"\nKumpulrejo, Parengan, Tuban - WA 082234665717"}
+function simpan(){document.getElementById("hasil").innerHTML="<b>WES KESIMPEN!</b><br>"+rekap().replace(/\n/g,"<br>");alert("Absen Murid wes kesimpen!")}
+function kirimWA(){window.open("https://wa.me/6282234665717?text="+encodeURIComponent(rekap()),"_blank")}
+tampil();
+</script></body></html></pre>
+        </body>
+    </html>
