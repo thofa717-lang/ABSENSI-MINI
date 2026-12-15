@@ -1,0 +1,174 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ABSEN GURU & SISWA - MI NURUL ISLAM</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',system-ui,sans-serif;background:#F0FDF4}
+header{background:linear-gradient(135deg,#065F46 0%,#059669 45%,#D97706 100%);color:#fff;padding:18px 14px 20px;text-align:center;border-radius:0 0 28px 28px;box-shadow:0 6px 20px rgba(6,95,70,.35)}
+.logo-menyatu{width:110px;height:110px;object-fit:contain;display:block;margin:0 auto 8px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.35))}
+header h1{margin:0;font-size:22px}header p{margin:6px 0 0;font-size:12.5px;line-height:1.5}
+header .sub{background:rgba(255,255,255,.25);display:inline-block;padding:6px 14px;border-radius:20px;font-size:11px;font-weight:700;margin-top:8px}
+.btn-header{background:#fff;color:#065F46;border:0;padding:10px 20px;border-radius:20px;font-weight:800;margin-top:10px;cursor:pointer;font-size:14px}
+main{padding:16px;max-width:960px;margin:auto}
+.card{background:#fff;border-radius:24px;padding:20px;margin-bottom:14px;box-shadow:0 8px 20px rgba(0,0,0,.07);border:1px solid #E5E7EB}
+label{font-weight:800;font-size:13px;color:#374151;display:block;margin-top:4px}
+input,select{width:100%;padding:14px;margin:6px 0 12px;border:2px solid #E5E7EB;border-radius:16px;font-size:15px;background:#F9FAFB}
+input:focus,select:focus{border-color:#059669;outline:none;background:#fff}
+.btn{background:linear-gradient(135deg,#059669,#10B981);color:#fff;border:0;padding:15px;border-radius:16px;font-weight:800;width:100%;cursor:pointer;font-size:15px}
+.back{background:#111827;color:#fff;border:0;padding:13px 16px;border-radius:20px;font-weight:800;margin-bottom:14px;width:100%;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.menu{border:0;border-radius:24px;padding:22px 10px;color:#fff;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 8px 16px rgba(0,0,0,.15);line-height:1.4}
+.menu span{font-size:40px;display:block;margin-bottom:4px}.menu small{font-weight:400;font-size:11px;opacity:.9}
+.c1{background:linear-gradient(135deg,#16A34A,#22C55E)}.c2{background:linear-gradient(135deg,#2563EB,#3B82F6)}.c3{background:linear-gradient(135deg,#9333EA,#A855F7)}.c4{background:linear-gradient(135deg,#EA580C,#F97316)}.c5{background:linear-gradient(135deg,#0891B2,#06B6D4)}.c6{background:linear-gradient(135deg,#DC2626,#EF4444)}.c7{background:linear-gradient(135deg,#059669,#10B981)}.c8{background:linear-gradient(135deg,#7C3AED,#8B5CF6)}
+.tabel{width:100%;border-collapse:collapse;font-size:13px}.tabel td,.tabel th{border:1px solid #E5E7EB;padding:9px;text-align:center}.tabel th{background:#065F46;color:#fff}
+.info-box{background:linear-gradient(135deg,#ECFDF5,#FEF3C7);border-radius:18px;padding:16px;text-align:center;border:1px solid #FDE68A}
+.stat{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:8px;margin:12px 0}.stat div{background:#F9FAFB;border-radius:14px;padding:10px 4px;text-align:center;border:1px solid #E5E7EB}.stat b{font-size:20px;display:block}.small{font-size:12px;color:#6B7280}
+.badge{padding:5px 10px;border-radius:20px;font-size:11px;font-weight:800}.bg-hadir{background:#DCFCE7;color:#166534}.bg-izin{background:#FEF9C3;color:#854D0E}.bg-sakit{background:#DBEAFE;color:#1E40AF}.bg-alpa{background:#FEE2E2;color:#991B1B}.bg-terlambat{background:#FFEDD5;color:#9A3412}
+@media print{.no-print,.back,header{display:none!important}}
+@media(max-width:600px){.stat{grid-template-columns:1fr 1fr 1fr}}
+</style></head>
+<body>
+<header>
+<!-- LOGO KEMENAG MENYATU - GAK ONO LINGKARAN, GAK ONO KOTAK PUTIH -->
+<img class="logo-menyatu" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Seal_of_the_Ministry_of_Religious_Affairs_of_the_Republic_of_Indonesia.svg/250px-Seal_of_the_Ministry_of_Religious_Affairs_of_the_Republic_of_Indonesia.svg.png" alt="Logo Kemenag">
+<h1>✅ ABSEN GURU & SISWA</h1>
+<p><b>MI NURUL ISLAM</b><br>Kumpulrejo • Parengan • Tuban<br>Kementerian Agama Republik Indonesia</p>
+<div class="sub">✨ Bahasa Indonesia • Rekap Harian • Mingguan • Bulanan ✨</div><br>
+<button class="btn-header" onclick="kembali()">🏠 MENU UTAMA</button>
+</header>
+<main>
+<div id="menuUtama" class="card" style="text-align:center"><div style="font-size:52px">🕌</div><h2 style="margin:8px 0 4px">Selamat Datang!</h2><p class="small">Absen Guru & Siswa MI Nurul Islam<br><b>Nama Guru & Siswa Hanya Pilihan Saja</b></p><div class="info-box"><b>📅 Hari Ini:</b> <span id="tglHariIni"></span><br><span class="small">Guru: 9 Orang • Siswa: 113 Anak</span></div><p class="small" style="margin-top:10px">👇 Silakan Klik Menu Di Bawah Ini 👇</p></div>
+<div id="gridMenu" class="grid">
+<button type="button" class="menu c1" onclick="buka('absenSiswa')"><span>🧑‍🎓</span>Absen Siswa<br><small>Pilih Kelas & Nama</small></button>
+<button type="button" class="menu c2" onclick="buka('absenGuru')"><span>👨‍🏫</span>Absen Guru<br><small>Pilih Nama Saja</small></button>
+<button type="button" class="menu c3" onclick="buka('rekapHariSiswa')"><span>📅</span>Rekap Siswa<br><small>Per Hari</small></button>
+<button type="button" class="menu c7" onclick="buka('rekapHariGuru')"><span>👨‍🏫📅</span>Rekap Guru<br><small>Per Hari</small></button>
+<button type="button" class="menu c4" onclick="buka('rekapMinggu')"><span>📆</span>Rekap Siswa<br><small>Per Minggu</small></button>
+<button type="button" class="menu c8" onclick="buka('rekapMingguGuru')"><span>📆👨‍🏫</span>Rekap Guru<br><small>Per Minggu</small></button>
+<button type="button" class="menu c5" onclick="buka('rekapBulan')"><span>🗓️</span>Rekap Siswa<br><small>Per Bulan</small></button>
+<button type="button" class="menu c6" onclick="buka('rekapBulanGuru')"><span>🗓️👨‍🏫</span>Rekap Guru<br><small>Per Bulan</small></button>
+</div>
+<button type="button" id="btnKembali" class="back no-print" style="display:none" onclick="kembali()">⬅️ KEMBALI KE MENU - KLIK DI SINI</button>
+<div id="isi" class="card" style="display:none"></div>
+</main>
+<script>
+let GURU=[
+{nama:"MUSTOFA, S.Pd.I",jabatan:"Kepala Madrasah - PAI"},
+{nama:"SITI MAHMUDAH, S.Pd",jabatan:"Guru Kelas 1 - Sarpras"},
+{nama:"KASWITI, S.Pd",jabatan:"Guru Kelas 2 - Humas / Admin"},
+{nama:"KUSTIMAH, S.Pd",jabatan:"Guru Kelas 3 - Pustaka / UKS"},
+{nama:"SITI MUNAWAROH, S.Pd",jabatan:"Guru Kelas 4 - Kamtib"},
+{nama:"MOH. MUTTAQIN, S.Pd",jabatan:"Guru Kelas 5 - Pramuka"},
+{nama:"SITI NURHIDAYAH, S.Pd",jabatan:"Guru Kelas 6 - Kurikulum"},
+{nama:"ANANG SASMIKO, S.Pd",jabatan:"Bahasa Inggris - Operator"},
+{nama:"KARIMATUM MAS'ULA, S.Ag",jabatan:"PAI - Pustaka / UKS"}
+];
+let SISWA={
+"Kelas 1":["ABDUL HAFIDZ HIDAYATURROBI","ABYASA MANGGALA NARESWARA CARIMMA PUTRA","AHMAD ARYAN KURNIAWAN","AHMAD BILAL HAFIZ ATHOILAH","AHMAD HABIBI SYAKIL","AHMAD NUR FAIZ","AHMAD RAYYAN KURNIAWAN","AIZA KIRANIA LEIA","AKRAM ZAYDAN HIDAYATULLAH","ASYIFA PUTRI","AZZUHRA FAIZUL MUNA","BAHRUL LATIF RIDWAN","GENDUK ANISA PUTRI","HUMAIRA ZADA MUFIDAH","IMAM KURNIA","JAMALUDDIN HABIBY","LAYLA NAJMA HAKHIZA","MUHAMMAD ALIF DWI AVIF FADLI","MUHAMAD IRFAN MAHMUDI","NURIL MAULANA AL MUBAROK","NURUL HUDA ZAZULI","RICKO MUHAMMAD SEFTIAN","SYARIF AQMAR ALVARO","ZALFA NUR ADINDA","HUSNA SYAFAATUL MUBARAK"],
+"Kelas 2":["ABID NUR ZAKY","ABILA MEDIAN PUTRI","AHMAD DEWA DINATA","AHMAD PUJI SANTOSO","ALFINA ROSE MALIKA","ANDIKA AR RAHMAN","ANDIN SRI LESTARI","ANGGA ADITYA WIJAYA","ARIEL FAIZA ARDHANI","ATHABIKAL HUSNA","AQILA KHOIRUNNISA","AZZAHRA KHOIRUNNISSA","AZZAM MARUF IHSAN","AZKA ADLI SAPUTRA","DHIO GHEVANO AL GHIFARI","HANIN RAYHANA SYAHIRA","KAMILA AZZAHRA NUR RIZQIYA","MAULANA AZRIL ALFARIQ","MUHAMMAD AKMAL SAIFUL QOHAR","MUHAMMAD HIFDIL ISLAM","SITI SABRINA AISYAH","SEPTIAN ABDUL MUIZ"],
+"Kelas 3":["AHMAD ROBITH IKMALAL FIKRI","ARSHAKA VIRENDRA SHAFWAN","ARSYILA ARDININGRUM","AULYA IZZATUNNISA","CANDRA GITHA","CANDRA NINGTYAS","DHAFIN DWI ANDHIKA","DHEFITA NISSA NUR AZIZAH","EARLY NAJIHA SEPTIANA","FATIMAH HIDAYATUNNISA","JIHAN SASA THALITA ULFA","LATHIFA NAUFALIN NIAMAH","MUHAMMAD FAZA KEMALUL MAZIY","MUSLIHATUL UMMAH","NADIRA AULIYA NOVITA","NARAYA ALYSHA ALMAGHFIRA","RIZKY ADAM AL FAHRI","SAFIA TANIA MECCA"],
+"Kelas 4":["AHMAD FARIS MAULANA","AHMAD RIDWAN WILYANSYAH","ALISYA ANINDITA SALSABILA","AUREL ALIVIA ZULMAYANA","HIDAYATUL WAHIDIYAH","KAFA ZAINUN NIAM","KHALWA ALISA REYFA SUGIONO","M NAIMUL WILDAN LABIB","MOHAMMAD FATKHUL ROZIK","MUHAMMAD ARIFIN ILHAM","MUHAMMAD FAISAL HANIF","MUHAMMAD IRSYADUL IBAD","NOVAINA THALITA ZAHRANI ISMI","NUR HANA AULIA AZZAHRA","RISDIANTO","TANIA CALLISTA PUTRI","VAREL BRAM WIJAYA","FELLICIA NAUFALIN RAMADHANI","QUBAILA FAJRIYA KHAIRANI","ALAYYAHANUM ADAWIYAH"],
+"Kelas 5":["AGUS SUSILO PRIYO UTOMO","AHMAD HUSAIN ASYIFA","AHMAD MAULANA YUSUF EFENDI","ALVIAN NICHO PRATAMA","ASIFHA CINTA ADELIA","ASYRAF ASKARI AL HAKIM","BILQIS KEYSA RIFDA","DAFFA IBNU HAVIDZ","FAIHA AKMA JANITRA"],
+"Kelas 6":["AHMADA NURIL HUDA","AHMAD FIDAUL HAQ","ARGA SAPUTRA","DEVIANA NUR RAMADHANI","EMHA SYAIQ EL BARQIE","ERLITA ARSIFA SALSABILA","JUANITA VALENCIA PUTRI","LAILA EKA RAHMAWATI","MEISYA VENTYA NUR","M NUR KHOLIS","MUHAMMAD ALI ZAINAL ABIDIN","MUHAMMAD NAUFAL JALALUDDIN","MUHAMMAD SYAMSUL ARIFIN","NUR KHORIB","SAIFUL RIZAL","SATRIO WAHYU UTOMO","SITI SYAFIA INDRIANI","SYARIF IQBAL MAULANA","THOMY WIJAYA"]
+};
+let DB=JSON.parse(localStorage.getItem("absenfinal13")||"null")||{absenSiswa:{},absenGuru:{}};
+function save(){localStorage.setItem("absenfinal13",JSON.stringify(DB))}
+document.getElementById("tglHariIni").innerText=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+function kembali(){document.getElementById("isi").style.display="none";document.getElementById("btnKembali").style.display="none";document.getElementById("gridMenu").style.display="grid";document.getElementById("menuUtama").style.display="block";window.scrollTo(0,0);}
+function tglIndo(t){if(!t)return "-";let d=new Date(t+"T00:00:00");return d.toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"})}
+function warnaStatus(s){if(s=="Hadir")return "bg-hadir";if(s=="Izin")return "bg-izin";if(s=="Sakit")return "bg-sakit";if(s=="Alpa")return "bg-alpa";if(s=="Terlambat")return "bg-terlambat";return ""}
+function buka(m){
+document.getElementById("gridMenu").style.display="none";document.getElementById("menuUtama").style.display="none";
+let isi=document.getElementById("isi");isi.style.display="block";document.getElementById("btnKembali").style.display="block";window.scrollTo(0,0);
+let tglDef=new Date().toISOString().slice(0,10);
+if(m=="absenSiswa"){
+let tgl=localStorage.getItem("tmp_tgl")||tglDef; let kelas=localStorage.getItem("tmp_kelas")||"Kelas 1";
+let sudah=DB.absenSiswa[tgl]&&DB.absenSiswa[tgl][kelas]?DB.absenSiswa[tgl][kelas]:{};
+isi.innerHTML="<h3>🧑‍🎓 Absen Siswa - Cukup Pilihan Saja</h3><label>1. Pilih Tanggal</label><input type=date value='"+tgl+"' onchange=\"localStorage.setItem('tmp_tgl',this.value);buka('absenSiswa')\"><label>2. Pilih Kelas</label><select onchange=\"localStorage.setItem('tmp_kelas',this.value);buka('absenSiswa')\">"+Object.keys(SISWA).map(k=>"<option "+(k==kelas?"selected":"")+">"+k+"</option>").join("")+"</select><label>3. Pilih Nama Siswa - "+kelas+"</label><select id=p_nama><option value=''>-- Pilih Nama Siswa --</option>"+SISWA[kelas].map(n=>"<option>"+n+"</option>").join("")+"</select><label>4. Pilih Status Kehadiran</label><select id=p_status><option>Hadir</option><option>Izin</option><option>Sakit</option><option>Alpa</option><option>Terlambat</option></select><label>5. Keterangan (Opsional)</label><input id=p_ket placeholder='Contoh: Izin ada acara keluarga...'><button type=button class=btn onclick='simpanSatuSiswa()'>💾 Simpan Absen Siswa Ini</button><br><br><button type=button class=btn style='background:linear-gradient(135deg,#D97706,#F59E0B)' onclick=\"tandaiSemua('"+tgl+"','"+kelas+"','Hadir')\">✅ Tandai Semua Siswa Kelas Ini Hadir</button><div class=info-box style='margin-top:14px'><b>"+tglIndo(tgl)+" - "+kelas+"</b><br>Sudah Diabsen: "+Object.keys(sudah).length+" / "+SISWA[kelas].length+" Siswa</div>";
+}
+if(m=="absenGuru"){
+let tgl=localStorage.getItem("tmp_tgl_guru")||tglDef;
+let sudah=DB.absenGuru[tgl]||{};
+isi.innerHTML="<h3>👨‍🏫 Absen Guru - Cukup Pilihan Saja</h3><label>1. Pilih Tanggal</label><input type=date value='"+tgl+"' onchange=\"localStorage.setItem('tmp_tgl_guru',this.value);buka('absenGuru')\"><label>2. Pilih Nama Guru - 9 Orang</label><select id=g_nama><option value=''>-- Pilih Nama Guru --</option>"+GURU.map(g=>"<option>"+g.nama+" - "+g.jabatan+"</option>").join("")+"</select><label>3. Pilih Status Kehadiran</label><select id=g_status><option>Hadir</option><option>Izin</option><option>Sakit</option><option>Alpa</option><option>Terlambat</option></select><label>4. Keterangan (Opsional)</label><input id=g_ket placeholder='Contoh: Izin rapat...'><button type=button class=btn onclick='simpanSatuGuru()'>💾 Simpan Absen Guru Ini</button><br><br><button type=button class=btn style='background:linear-gradient(135deg,#D97706,#F59E0B)' onclick=\"tandaiSemuaGuru('"+tgl+"','Hadir')\">✅ Tandai Semua Guru Hadir</button><div class=info-box style='margin-top:14px'><b>"+tglIndo(tgl)+"</b><br>Sudah Diabsen: "+Object.keys(sudah).length+" / 9 Guru</div>";
+}
+if(m=="rekapHariSiswa"){
+let tgl=localStorage.getItem("tmp_tgl")||tglDef;
+isi.innerHTML="<h3>📅 Rekap Siswa Per Hari</h3><label>Pilih Tanggal</label><input type=date value='"+tgl+"' onchange=\"localStorage.setItem('tmp_tgl',this.value);buka('rekapHariSiswa')\"><h4>"+tglIndo(tgl)+"</h4>"+Object.keys(SISWA).map(kelas=>{
+let data=DB.absenSiswa[tgl]&&DB.absenSiswa[tgl][kelas]?DB.absenSiswa[tgl][kelas]:{};
+let h={Hadir:0,Izin:0,Sakit:0,Alpa:0,Terlambat:0,Belum:0};
+SISWA[kelas].forEach(n=>{let s=data[n]?(data[n].status||data[n]):"Belum"; if(s=="Belum")h.Belum++;else h[s]++});
+return "<div class=card style='padding:14px'><b>"+kelas+" - "+SISWA[kelas].length+" Siswa</b><div class=stat><div><b>"+h.Hadir+"</b><span class=small>Hadir</span></div><div><b>"+h.Izin+"</b><span class=small>Izin</span></div><div><b>"+h.Sakit+"</b><span class=small>Sakit</span></div><div><b>"+h.Alpa+"</b><span class=small>Alpa</span></div><div><b>"+h.Terlambat+"</b><span class=small>Terlambat</span></div></div><span class=small>Tidak Hadir: "+(SISWA[kelas].filter(n=>data[n]&&(data[n].status||data[n])!="Hadir").map(n=>n+" ("+(data[n].status||data[n])+")").join(", ")||"- Tidak Ada -")+"</span></div>"
+}).join("")+"<button type=button class=btn onclick='window.print()'>🖨️ Cetak Rekap Siswa Harian</button>";
+}
+if(m=="rekapHariGuru"){
+let tgl=localStorage.getItem("tmp_tgl_guru")||tglDef;
+let data=DB.absenGuru[tgl]||{};
+let h={Hadir:0,Izin:0,Sakit:0,Alpa:0,Terlambat:0,Belum:0};
+GURU.forEach(g=>{let s=data[g.nama]?(data[g.nama].status||data[g.nama]):"Belum"; if(s=="Belum")h.Belum++;else h[s]++});
+isi.innerHTML="<h3>👨‍🏫📅 Rekap Guru Per Hari</h3><label>Pilih Tanggal</label><input type=date value='"+tgl+"' onchange=\"localStorage.setItem('tmp_tgl_guru',this.value);buka('rekapHariGuru')\"><h4>"+tglIndo(tgl)+"</h4><div class=stat><div><b>"+h.Hadir+"</b><span class=small>Hadir</span></div><div><b>"+h.Izin+"</b><span class=small>Izin</span></div><div><b>"+h.Sakit+"</b><span class=small>Sakit</span></div><div><b>"+h.Alpa+"</b><span class=small>Alpa</span></div><div><b>"+h.Terlambat+"</b><span class=small>Terlambat</span></div></div><table class=tabel><tr><th>No</th><th>Nama Guru</th><th>Jabatan</th><th>Status</th><th>Keterangan</th></tr>"+GURU.map((g,i)=>"<tr><td>"+(i+1)+"</td><td style='text-align:left'>"+g.nama+"</td><td>"+g.jabatan+"</td><td><span class='badge "+warnaStatus(data[g.nama]?(data[g.nama].status||data[g.nama]):"")+"'>"+(data[g.nama]?(data[g.nama].status||data[g.nama]):"Belum Diabsen")+"</span></td><td>"+(data[g.nama]?.ket||"-")+"</td></tr>").join("")+"</table><br><button type=button class=btn onclick='window.print()'>🖨️ Cetak Rekap Guru Harian</button>";
+}
+if(m=="rekapMinggu"){
+let awal=localStorage.getItem("tmp_minggu")||tglDef;
+isi.innerHTML="<h3>📆 Rekap Siswa Per Minggu</h3><label>Tanggal Awal Minggu (Senin)</label><input type=date value='"+awal+"' onchange=\"localStorage.setItem('tmp_minggu',this.value);buka('rekapMinggu')\">";
+let hari=[]; let d=new Date(awal+"T00:00:00"); for(let i=0;i<6;i++){let dd=new Date(d);dd.setDate(d.getDate()+i);hari.push(dd.toISOString().slice(0,10));}
+isi.innerHTML+="<table class=tabel><tr><th>Kelas</th><th>Hadir</th><th>Izin</th><th>Sakit</th><th>Alpa</th><th>Terlambat</th><th>Tidak Hadir</th></tr>"+Object.keys(SISWA).map(kelas=>{
+let tot={Hadir:0,Izin:0,Sakit:0,Alpa:0,Terlambat:0};
+hari.forEach(t=>{let data=DB.absenSiswa[t]&&DB.absenSiswa[t][kelas]?DB.absenSiswa[t][kelas]:{}; SISWA[kelas].forEach(n=>{let s=data[n]?(data[n].status||data[n]):null; if(s&&tot[s]!==undefined)tot[s]++})});
+return "<tr><td>"+kelas+"</td><td>"+tot.Hadir+"</td><td>"+tot.Izin+"</td><td>"+tot.Sakit+"</td><td>"+tot.Alpa+"</td><td>"+tot.Terlambat+"</td><td><b>"+(tot.Izin+tot.Sakit+tot.Alpa+tot.Terlambat)+"</b></td></tr>"
+}).join("")+"</table><br><button type=button class=btn onclick='window.print()'>🖨️ Cetak Rekap Siswa Mingguan</button>";
+}
+if(m=="rekapMingguGuru"){
+let awal=localStorage.getItem("tmp_minggu_guru")||tglDef;
+isi.innerHTML="<h3>📆👨‍🏫 Rekap Guru Per Minggu</h3><label>Tanggal Awal Minggu (Senin)</label><input type=date value='"+awal+"' onchange=\"localStorage.setItem('tmp_minggu_guru',this.value);buka('rekapMingguGuru')\">";
+let hari=[]; let d=new Date(awal+"T00:00:00"); for(let i=0;i<6;i++){let dd=new Date(d);dd.setDate(d.getDate()+i);hari.push(dd.toISOString().slice(0,10));}
+isi.innerHTML+="<table class=tabel><tr><th>No</th><th>Nama Guru</th><th>Hadir</th><th>Izin</th><th>Sakit</th><th>Alpa</th><th>Terlambat</th></tr>"+GURU.map((g,i)=>{
+let tot={Hadir:0,Izin:0,Sakit:0,Alpa:0,Terlambat:0};
+hari.forEach(t=>{let s=DB.absenGuru[t]&&DB.absenGuru[t][g.nama]?(DB.absenGuru[t][g.nama].status||DB.absenGuru[t][g.nama]):null; if(s&&tot[s]!==undefined)tot[s]++});
+return "<tr><td>"+(i+1)+"</td><td style='text-align:left'>"+g.nama+"</td><td>"+tot.Hadir+"</td><td>"+tot.Izin+"</td><td>"+tot.Sakit+"</td><td>"+tot.Alpa+"</td><td>"+tot.Terlambat+"</td></tr>"
+}).join("")+"</table><br><button type=button class=btn onclick='window.print()'>🖨️ Cetak Rekap Guru Mingguan</button>";
+}
+if(m=="rekapBulan"){
+let bln=localStorage.getItem("tmp_bulan")||tglDef.slice(0,7);
+isi.innerHTML="<h3>🗓️ Rekap Siswa Per Bulan</h3><label>Pilih Bulan</label><input type=month value='"+bln+"' onchange=\"localStorage.setItem('tmp_bulan',this.value);buka('rekapBulan')\">";
+let daftar=Object.keys(DB.absenSiswa).filter(t=>t.startsWith(bln)).sort();
+isi.innerHTML+="<p class=small>Bulan: "+bln+" - Hari Diabsen: "+daftar.length+" Hari</p><table class=tabel><tr><th>Kelas</th><th>Hadir</th><th>Izin</th><th>Sakit</th><th>Alpa</th><th>Terlambat</th><th>% Hadir</th></tr>"+Object.keys(SISWA).map(kelas=>{
+let tot={Hadir:0,Izin:0,Sakit:0,Alpa:0,Terlambat:0};
+daftar.forEach(t=>{let data=DB.absenSiswa[t][kelas]||{}; SISWA[kelas].forEach(n=>{let s=data[n]?(data[n].status||data[n]):null; if(s&&tot[s]!==undefined)tot[s]++})});
+let total=tot.Hadir+tot.Izin+tot.Sakit+tot.Alpa+tot.Terlambat; let persen=total?Math.round(tot.Hadir/total*100):0;
+return "<tr><td>"+kelas+"</td><td>"+tot.Hadir+"</td><td>"+tot.Izin+"</td><td>"+tot.Sakit+"</td><td>"+tot.Alpa+"</td><td>"+tot.Terlambat+"</td><td><b>"+persen+"%</b></td></tr>"
+}).join("")+"</table><br><button type=button class=btn onclick='window.print()'>🖨️ Cetak Rekap Siswa Bulanan</button>";
+}
+if(m=="rekapBulanGuru"){
+let bln=localStorage.getItem("tmp_bulan_guru")||tglDef.slice(0,7);
+isi.innerHTML="<h3>🗓️👨‍🏫 Rekap Guru Per Bulan</h3><label>Pilih Bulan</label><input type=month value='"+bln+"' onchange=\"localStorage.setItem('tmp_bulan_guru',this.value);buka('rekapBulanGuru')\">";
+let daftar=Object.keys(DB.absenGuru).filter(t=>t.startsWith(bln)).sort();
+isi.innerHTML+="<p class=small>Bulan: "+bln+" - Hari Diabsen: "+daftar.length+" Hari</p><table class=tabel><tr><th>No</th><th>Nama Guru</th><th>Hadir</th><th>Izin</th><th>Sakit</th><th>Alpa</th><th>Terlambat</th><th>% Hadir</th></tr>"+GURU.map((g,i)=>{
+let tot={Hadir:0,Izin:0,Sakit:0,Alpa:0,Terlambat:0};
+daftar.forEach(t=>{let s=DB.absenGuru[t]&&DB.absenGuru[t][g.nama]?(DB.absenGuru[t][g.nama].status||DB.absenGuru[t][g.nama]):null; if(s&&tot[s]!==undefined)tot[s]++});
+let total=tot.Hadir+tot.Izin+tot.Sakit+tot.Alpa+tot.Terlambat; let persen=total?Math.round(tot.Hadir/total*100):0;
+return "<tr><td>"+(i+1)+"</td><td style='text-align:left'>"+g.nama+"</td><td>"+tot.Hadir+"</td><td>"+tot.Izin+"</td><td>"+tot.Sakit+"</td><td>"+tot.Alpa+"</td><td>"+tot.Terlambat+"</td><td><b>"+persen+"%</b></td></tr>"
+}).join("")+"</table><br><button type=button class=btn onclick='window.print()'>🖨️ Cetak Rekap Guru Bulanan</button>";
+}
+}
+function simpanSatuSiswa(){
+let tgl=document.querySelector('#isi input[type=date]').value; let kelas=localStorage.getItem("tmp_kelas")||"Kelas 1";
+let nama=document.getElementById("p_nama").value; let status=document.getElementById("p_status").value; let ket=document.getElementById("p_ket").value;
+if(!nama)return alert("Pilih Nama Siswa dulu, cak!");
+if(!DB.absenSiswa[tgl])DB.absenSiswa[tgl]={}; if(!DB.absenSiswa[tgl][kelas])DB.absenSiswa[tgl][kelas]={};
+DB.absenSiswa[tgl][kelas][nama]={status:status,ket:ket}; save(); localStorage.setItem("tmp_tgl",tgl); alert("Absen "+nama+" - "+status+" Tersimpan!"); buka("absenSiswa");
+}
+function simpanSatuGuru(){
+let tgl=document.querySelector('#isi input[type=date]').value;
+let namaFull=document.getElementById("g_nama").value; let nama=namaFull.split(" - ")[0]; let status=document.getElementById("g_status").value; let ket=document.getElementById("g_ket").value;
+if(!nama)return alert("Pilih Nama Guru dulu, cak!");
+if(!DB.absenGuru[tgl])DB.absenGuru[tgl]={};
+DB.absenGuru[tgl][nama]={status:status,ket:ket}; save(); localStorage.setItem("tmp_tgl_guru",tgl); alert("Absen "+nama+" - "+status+" Tersimpan!"); buka("absenGuru");
+}
+function tandaiSemua(tgl,kelas,status){if(!DB.absenSiswa[tgl])DB.absenSiswa[tgl]={};if(!DB.absenSiswa[tgl][kelas])DB.absenSiswa[tgl][kelas]={};SISWA[kelas].forEach(n=>DB.absenSiswa[tgl][kelas][n]={status:status,ket:""});save();buka("absenSiswa")}
+function tandaiSemuaGuru(tgl,status){if(!DB.absenGuru[tgl])DB.absenGuru[tgl]={};GURU.forEach(g=>DB.absenGuru[tgl][g.nama]={status:status,ket:""});save();buka("absenGuru")}
+</script></body></html></pre>
+        </body>
+    </html>
